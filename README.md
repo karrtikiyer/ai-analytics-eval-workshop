@@ -64,15 +64,12 @@ uv run python demo/text2sql_simple.py --test
 ├── exercises/                    # Hands-on exercises
 │   ├── 01_spot_the_failure.md    # Individual exercise
 │   └── 02_group_breakout/        # Group exercise materials
-├── presentation/                 # Slides
-│   └── 01_title.md ... 09_resources.md
+│       ├── layer_cheatsheet.md   # Quick reference for evaluation layers
+│       └── scenario_a_ecommerce.md  # E-commerce scenario for breakout
 ├── resources/                    # Take-home materials
-│   ├── framework_template.md     # Fillable evaluation template
-│   ├── evaluation_checklist.md   # Practical checklist
 │   ├── layer_research_grounding.md  # Research backing for each layer
 │   └── references.md             # Full reference list
 └── supplementary/                # Optional deep-dive content
-    ├── pinterest_case_study.md   # Industry case study
     ├── agentic_text2sql_future.md # Agentic approaches discussion
     └── metrics_reference_guide.md # Detailed metrics reference
 ```
