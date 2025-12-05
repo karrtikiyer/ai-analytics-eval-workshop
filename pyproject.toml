@@ -1,0 +1,10 @@
+[project]
+name = "ai-analytics-eval-workshop"
+version = "0.1.0"
+description = "Workshop materials for 'Beyond Accuracy: The Evaluation Challenge in AI Analytics'"
+readme = "README.md"
+requires-python = ">=3.11.1"
+dependencies = [
+    "anthropic>=0.75.0",
+    "python-dotenv>=1.2.1",
+]
